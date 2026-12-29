@@ -6,6 +6,16 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.13.0] - 2026-12-29
+
+### Añadido
+
+- Agradecimientos en «Cuadra tu horario» a quienes pasaron los horarios.
+
+### Cambiado
+
+- «Cuadra tu horario»: oferta 2027-1 de Ingeniería Forestal.
+
 ## [0.12.0] - 2026-12-29
 
 ### Añadido
