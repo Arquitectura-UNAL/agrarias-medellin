@@ -6,6 +6,16 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.12.0] - 2026-12-29
+
+### Añadido
+
+- Instalada como app, la web se descarga completa una vez y funciona sin internet.
+
+### Cambiado
+
+- Menos consumo de CDN: fotos recomprimidas, imágenes guardadas 30 días y revisión de versión cada 30 minutos.
+
 ## [0.11.0] - 2026-12-29
 
 ### Cambiado
