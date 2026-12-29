@@ -8,10 +8,10 @@ import Visor from '../components/Visor.astro';
 import { CARRERAS } from '../data/carreras.js';
 import { FOTOS } from '../data/fotos.js';
 
-const CIFRAS = [['4', 'pregrados'], ['4', 'departamentos'], ['4', 'estaciones agrarias'], ['1914', 'año de origen']];
+const CIFRAS = [['4', 'pregrados'], ['4', 'departamentos'], ['5', 'estaciones agrarias'], ['1914', 'año de origen']];
 const LOGROS = [
   { n: '1914', texto: 'origen de la Sede Medellín con la Escuela de Agricultura Tropical' },
-  { n: '4', texto: 'estaciones agrarias y forestales como laboratorios vivos' },
+  { n: '5', texto: 'estaciones agrarias y forestales como laboratorios vivos' },
   { n: '100+', texto: 'años impulsando el campo, los bosques y el desarrollo agrario' },
 ];
 const ESCENAS = [
@@ -77,7 +77,7 @@ const filas = [FOTOS.slice(0, 8), FOTOS.slice(8)];
           </div>
           <div class="historia__t">
             <Letras class="titulo" texto="Desde 1914" />
-            <p class="grande">Fue la piedra angular de la Sede Medellín. Hoy integra cuatro departamentos y cuatro estaciones agrarias y forestales en diferentes pisos térmicos de Antioquia.</p>
+            <p class="grande">Fue la piedra angular de la Sede Medellín. Hoy integra cuatro departamentos y cinco estaciones agrarias y forestales en diferentes pisos térmicos de Antioquia.</p>
             <ol class="anios" data-anios>
               {HISTORIA.map((h, i) => <li class:list={{ on: i === 0 }}><b>{h.anio}</b><span>{h.texto}</span></li>)}
             </ol>

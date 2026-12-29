@@ -13,24 +13,18 @@
       <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(270)"/>
       <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(315)"/>
     </g>
-    <!-- Engranaje agrícola + gota de riego -->
-    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round">
-      <circle r="38"/>
-      <rect x="-8" y="-48" width="16" height="96" rx="4"/>
-      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(45)"/>
-      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(90)"/>
-      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(135)"/>
+    <!-- Tractor -->
+    <g stroke="#2A210D" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-34 -40 H0 L5 -8 H-34 Z" fill="#2A210D" stroke-width="5"/>
+      <path d="M-27 -32 H-6 L-3 -13 H-27 Z" fill="#fff" stroke="none"/>
+      <path d="M26 -10 V-32 H32" fill="none" stroke-width="6"/>
+      <path d="M-34 -10 H40 Q46 -10 46 -4 V22 H-6 Z" fill="#FBBF24" stroke-width="4"/>
+      <path d="M26 -2 H38 M26 6 H38" fill="none" stroke-width="3.5"/>
+      <circle cx="-19" cy="19" r="26" fill="#2A210D" stroke="#fff" stroke-width="5"/>
+      <circle cx="-19" cy="19" r="12" fill="#FBBF24" stroke="none"/>
+      <circle cx="-19" cy="19" r="4" fill="#2A210D" stroke="none"/>
+      <circle cx="31" cy="29" r="16" fill="#2A210D" stroke="#fff" stroke-width="5"/>
+      <circle cx="31" cy="29" r="6" fill="#FBBF24" stroke="none"/>
     </g>
-    <g fill="#2A210D">
-      <circle r="38"/>
-      <rect x="-8" y="-48" width="16" height="96" rx="4"/>
-      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(45)"/>
-      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(90)"/>
-      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(135)"/>
-    </g>
-    <circle r="24" fill="#fff"/>
-    <!-- Gota de agua (riego) y brote -->
-    <path d="M0 -20 C12 -4 17 5 17 13 A17 17 0 0 1 -17 13 C-17 5 -12 -4 0 -20Z" fill="#FBBF24" stroke="#2A210D" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M-5 14 C-1 8 5 7 9 11 C5 17 -1 18 -5 14Z" fill="#2A210D"/>
   </g>
 </svg>

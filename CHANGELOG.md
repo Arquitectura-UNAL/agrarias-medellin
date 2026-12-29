@@ -6,6 +6,13 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.9.0] - 2026-12-29
+
+### Cambiado
+
+- Logos nuevos: un tractor para Ingeniería Agrícola y un paisaje de conservación (montaña, río y ave) para Ingeniería Forestal.
+- Son cinco estaciones agrarias: se suma la Estación Medellín.
+
 ## [0.8.0] - 2026-12-29
 
 ### Añadido
