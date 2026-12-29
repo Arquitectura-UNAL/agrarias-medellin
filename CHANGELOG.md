@@ -6,6 +6,12 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.10.1] - 2026-12-29
+
+### Cambiado
+
+- «Cuadra tu horario»: «¿Eres de otra facultad?» resalta más.
+
 ## [0.10.0] - 2026-12-29
 
 ### Añadido
