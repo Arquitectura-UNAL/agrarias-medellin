@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200" width="1024" height="1024">
+  <defs><clipPath id="d"><circle r="96"/></clipPath></defs>
+  <g clip-path="url(#d)">
+    <circle r="100" fill="#fff"/>
+    <circle r="71" fill="none" stroke="#4ADE80" stroke-width="30"/>
+    <g fill="#143318">
+      <circle cx="0" cy="-71" r="6"/><circle cx="61.5" cy="-35.5" r="5"/><circle cx="61.5" cy="35.5" r="5"/>
+      <circle cx="0" cy="71" r="6"/><circle cx="-61.5" cy="35.5" r="5"/><circle cx="-61.5" cy="-35.5" r="5"/>
+    </g>
+    <!-- Halo blanco -->
+    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-46 28 Q0 8 46 28 Q28 52 0 54 Q-28 52 -46 28Z"/>
+      <path d="M0 32 V-44"/>
+      <path d="M0 24 C-22 24 -36 10 -34 -8 C-16 -6 -4 6 0 24Z"/>
+      <path d="M0 24 C22 24 36 10 34 -8 C16 -6 4 6 0 24Z"/>
+      <path d="M0 -8 C-14 -12 -20 -26 -14 -40 C-2 -34 2 -22 0 -8Z"/>
+      <path d="M0 -8 C14 -12 20 -26 14 -40 C2 -34 -2 -22 0 -8Z"/>
+      <path d="M0 -24 C-8 -36 -8 -48 0 -56 C8 -48 8 -36 0 -24Z"/>
+    </g>
+    <!-- Surco de tierra -->
+    <path d="M-46 28 Q0 8 46 28 Q28 52 0 54 Q-28 52 -46 28Z" fill="#143318"/>
+    <path d="M-30 37 Q0 23 30 37" fill="none" stroke="#4ADE80" stroke-width="5" stroke-linecap="round"/>
+    <!-- Tallo y espiga / hojas -->
+    <path d="M0 28 V-38" stroke="#143318" stroke-width="7" stroke-linecap="round"/>
+    <path d="M0 22 C-22 22 -36 8 -34 -10 C-16 -8 -4 4 0 22Z" fill="#4ADE80" stroke="#143318" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M0 22 C22 22 36 8 34 -10 C16 -8 4 4 0 22Z" fill="#143318"/>
+    <path d="M0 -6 C-14 -10 -20 -24 -14 -38 C-2 -32 2 -20 0 -6Z" fill="#143318"/>
+    <path d="M0 -6 C14 -10 20 -24 14 -38 C2 -32 -2 -20 0 -6Z" fill="#4ADE80" stroke="#143318" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M0 -22 C-9 -34 -8 -46 0 -54 C8 -46 9 -34 0 -22Z" fill="#143318"/>
+  </g>
+</svg>

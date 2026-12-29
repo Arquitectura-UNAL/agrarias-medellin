@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200" width="1024" height="1024">
+  <defs><clipPath id="d"><circle r="96"/></clipPath></defs>
+  <g clip-path="url(#d)">
+    <circle r="100" fill="#fff"/>
+    <circle r="71" fill="none" stroke="#FBBF24" stroke-width="30"/>
+    <g fill="#2A210D">
+      <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(0)"/>
+      <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(45)"/>
+      <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(90)"/>
+      <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(135)"/>
+      <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(180)"/>
+      <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(225)"/>
+      <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(270)"/>
+      <rect x="-4" y="-77" width="8" height="12" rx="2" transform="rotate(315)"/>
+    </g>
+    <!-- Engranaje agrícola + gota de riego -->
+    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round">
+      <circle r="38"/>
+      <rect x="-8" y="-48" width="16" height="96" rx="4"/>
+      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(45)"/>
+      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(90)"/>
+      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(135)"/>
+    </g>
+    <g fill="#2A210D">
+      <circle r="38"/>
+      <rect x="-8" y="-48" width="16" height="96" rx="4"/>
+      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(45)"/>
+      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(90)"/>
+      <rect x="-8" y="-48" width="16" height="96" rx="4" transform="rotate(135)"/>
+    </g>
+    <circle r="24" fill="#fff"/>
+    <!-- Gota de agua (riego) y brote -->
+    <path d="M0 -20 C12 -4 17 5 17 13 A17 17 0 0 1 -17 13 C-17 5 -12 -4 0 -20Z" fill="#FBBF24" stroke="#2A210D" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M-5 14 C-1 8 5 7 9 11 C5 17 -1 18 -5 14Z" fill="#2A210D"/>
+  </g>
+</svg>
