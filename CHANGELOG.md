@@ -6,6 +6,12 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.14.2] - 2026-12-29
+
+### Cambiado
+
+- El cambio de facultad lleva a la dirección de Arquitectura en Vercel.
+
 ## [0.14.1] - 2026-12-29
 
 ### Corregido
