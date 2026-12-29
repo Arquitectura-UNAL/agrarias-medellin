@@ -6,6 +6,10 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+### Corregido
+
+- El script de la base de los contadores usa los nombres y carreras de esta facultad.
+
 ## [0.14.2] - 2026-12-29
 
 ### Cambiado
