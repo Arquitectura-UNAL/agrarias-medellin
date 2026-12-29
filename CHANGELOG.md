@@ -6,6 +6,12 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.11.0] - 2026-12-29
+
+### Cambiado
+
+- «Cuadra tu horario»: tres materias compartidas con Ingeniería Física, con su oferta 2027-1.
+
 ## [0.10.1] - 2026-12-29
 
 ### Cambiado
