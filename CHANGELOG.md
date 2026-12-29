@@ -6,6 +6,12 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.14.0] - 2026-12-29
+
+### Cambiado
+
+- «Cuadra tu horario»: oferta 2027-1 de Ingeniería Agrícola, Ingeniería Agronómica y Zootecnia, con nuevos agradecimientos.
+
 ## [0.13.0] - 2026-12-29
 
 ### Añadido
