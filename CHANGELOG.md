@@ -6,6 +6,12 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.10.0] - 2026-12-29
+
+### Añadido
+
+- «Cuadra tu horario»: «¿Eres de otra facultad?» lleva al armador de las otras cuatro facultades.
+
 ## [0.9.0] - 2026-12-29
 
 ### Cambiado
