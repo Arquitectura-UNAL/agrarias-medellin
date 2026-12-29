@@ -6,6 +6,12 @@ Todos los cambios relevantes de Agrarias Medellín se documentan aquí. El forma
 
 ## [Sin publicar]
 
+## [0.14.1] - 2026-12-29
+
+### Corregido
+
+- El cambio de facultad lleva a la nueva dirección de Ciencias Humanas y Económicas.
+
 ## [0.14.0] - 2026-12-29
 
 ### Cambiado
